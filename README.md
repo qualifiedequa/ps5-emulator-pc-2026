@@ -54,3 +54,4 @@ A: Yes — full haptic feedback and adaptive triggers.
 ---
 
 *Use for educational and research purposes only.*
+ 
